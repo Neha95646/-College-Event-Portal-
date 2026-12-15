@@ -1,12 +1,13 @@
-College Event Management Portal
+**College Event Management Portal**
 Project Overview A web-based application designed to display
 and manage college events.
 
-Objectives - Display upcoming events.
+**Objectives - Display upcoming events.**
 Provide event information.
 Allow students to register.
 Display registration confirmation.
-Technologies Used
+
+**Technologies Used**
 HTML
 CSS
 JavaScript
